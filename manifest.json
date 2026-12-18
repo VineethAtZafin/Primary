@@ -1,0 +1,77 @@
+{
+  "source_file": "What's new.pdf",
+  "source_pages": 34,
+  "source_system": "Document360 PDF export",
+  "extraction": "PyMuPDF text with page labels and PDF hyperlink inventory",
+  "limitations": [
+    "Layout-heavy tables may have imperfect reading order",
+    "Embedded diagrams and screenshots are not converted to semantic descriptions",
+    "Linked articles are not included in this export",
+    "Release notes are not sufficient as authoritative configuration instructions"
+  ],
+  "documents": [
+    {
+      "file": "whats_new/whats-new.md",
+      "pdf_pages": [
+        2,
+        3
+      ],
+      "sha256": "33a8e3263ac12f56686487d7947390efa785a46718ebe4d42b603fab936940c5",
+      "links": 2
+    },
+    {
+      "file": "whats_new/product-releases.md",
+      "pdf_pages": [
+        4,
+        5
+      ],
+      "sha256": "5da04df406cc2daf0c56c4a0ae015080dd58588d889c74bc3a3d928e6d02ce4a",
+      "links": 1
+    },
+    {
+      "file": "whats_new/june-2023.md",
+      "pdf_pages": [
+        6,
+        11
+      ],
+      "sha256": "09efbc2fdb534ede02cc424d59d2fdbed451cff3700c5158c2662171a87bf918",
+      "links": 8
+    },
+    {
+      "file": "whats_new/july-2023.md",
+      "pdf_pages": [
+        12,
+        16
+      ],
+      "sha256": "df8c90a2cdca22c6017d19d4af4c0cb9f6d58a3109eb33ba002498dc2de90543",
+      "links": 10
+    },
+    {
+      "file": "whats_new/august-2023.md",
+      "pdf_pages": [
+        17,
+        22
+      ],
+      "sha256": "a94cac91390815b20be3320434d2ee54c98b2fbf91f0a8206b6e6aa04d60b958",
+      "links": 6
+    },
+    {
+      "file": "whats_new/updates-2024.md",
+      "pdf_pages": [
+        23,
+        30
+      ],
+      "sha256": "97beff1cca892a565f42380ba247ecefbcf13d244bb7054551c347c3c0219ee9",
+      "links": 26
+    },
+    {
+      "file": "whats_new/updates-2025.md",
+      "pdf_pages": [
+        31,
+        34
+      ],
+      "sha256": "90c6fa116e525a8c8e014f9358278c4ff5e043b7dbbf5e32faebb0f29f2de6a3",
+      "links": 3
+    }
+  ]
+}
